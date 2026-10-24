@@ -1,6 +1,6 @@
 {
   "name": "hookmark-mcp",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "MCP server for Hookmark — exposes the hook CLI as MCP tools for Claude Code",
   "type": "module",
   "main": "dist/index.js",
