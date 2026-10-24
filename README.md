@@ -39,6 +39,14 @@ Tell Claude:
 
 Claude will clone the repo, build it, and add it to your MCP config.
 
+Or install a release:
+
+```bash
+npm i -g https://github.com/mnott/Hook/releases/latest/download/hookmark-mcp.tgz
+```
+
+Update: `pai update --package hookmark-mcp`. The npm registry is no longer updated; releases come from GitHub.
+
 **Manual install:**
 
 Add to your Claude Code MCP config (`~/.claude.json`):
