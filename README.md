@@ -28,7 +28,7 @@ You never need to remember tool names or parameters.
 
 **Prerequisites:**
 - macOS with [Hookmark](https://hookproductivity.com) installed
-- Hookmark's `hook` CLI (`gem install hookmark` or installed with Hookmark)
+- Hookmark's `hook` CLI (`gem install hookapp`)
 - Node.js 18+ or Bun
 
 **Install with Claude Code:**
@@ -353,7 +353,7 @@ Hook URLs are stable identifiers — they survive file renames and moves (as lon
 ## Troubleshooting
 
 **"hook: command not found"**
-The `hook` CLI isn't in the expected path. Install it with `gem install hookmark` or set `HOOK_CLI` to point to your binary. Find it with `which hook` or `gem which hookmark`.
+The `hook` CLI isn't in the expected path. Install it with `gem install hookapp` or set `HOOK_CLI` to point to your binary. Find it with `which hook`.
 
 **"Hookmark is not running"**
 The `hook` CLI requires Hookmark.app to be running. Open it from Applications.
@@ -368,7 +368,7 @@ Claude Code needs accessibility permissions to interact with Hookmark via AppleS
 
 - macOS (Hookmark is macOS-only)
 - [Hookmark](https://hookproductivity.com) with an active license
-- `hook` CLI v2.0+ (`gem install hookmark`)
+- `hook` CLI v2.0+ (`gem install hookapp`)
 - Node.js 18+ or Bun
 
 ## License
